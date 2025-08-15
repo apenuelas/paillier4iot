@@ -1,0 +1,12 @@
+services:
+  tfm4stm32:
+    build:
+      context: .
+      dockerfile: dockerfile
+    image: tfm4stm32
+    container_name: tfm4stm32
+    volumes:
+      - ./external_volume:/app/tomsfastmath/external_volume
+    tty: true
+    stdin_open: true
+    working_dir: /app
